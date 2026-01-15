@@ -1,0 +1,209 @@
+@use "vars" as *;
+@use "mixins" as m;
+
+.header {
+  background: transparent;
+  padding: $space-4xl 0 0;
+  position: relative;
+  border-bottom: 1px solid $line-10;
+
+  background-image: url("../images/hero-bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  &__top {
+    padding: $space-xl 0;
+    border-top: 1px solid $line-20;
+    border-bottom: 1px solid $line-20;
+  }
+
+  &__container {
+    max-width: $container-max-width;
+    margin: 0 auto;
+    padding: 0 $container-padding;
+  }
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__logo {
+    max-width: 10rem;
+    flex-shrink: 0;
+    z-index: 10;
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: $space-lg;
+  }
+
+  &__menu {
+    display: flex;
+    gap: $space-xl;
+    margin: 0;
+    padding: 0;
+
+    @media (max-width: $breakpoint-lg) {
+      display: none;
+    }
+  }
+
+  &__menu-item {
+    margin: 0;
+    transition: transform .3s ease;
+
+    &:hover {
+      transform: translateY(3px);
+      color: rgba($default, 0.8);
+    }
+  }
+
+  &__menu-link {
+    @include m.montserrat(500);
+    font-size: $fs-lg;
+    color: $default;
+    transition: color $transition-base;
+  }
+
+  &__button {
+    @include m.montserrat(500);
+    font-size: $fs-lg;
+    color: $default;
+    text-decoration: none;
+    padding: $space-md $space-lg;
+    border: 1px solid rgba($default, 0.2);
+    border-radius: $radius-sm;
+    background: transparent;
+    cursor: pointer;
+    transition: all $transition-base;
+
+    &:hover {
+      background-color: rgba($default, 0.05);
+    }
+
+    @media (max-width: $breakpoint-lg) {
+      display: none;
+    }
+  }
+
+  &__burger {
+    display: none;
+    background: none;
+    border: none;
+    padding: 0;
+    width: 2rem;
+    height: 2rem;
+    position: relative;
+    cursor: pointer;
+    z-index: 10;
+
+    @media (max-width: $breakpoint-lg) {
+      display: block;
+    }
+
+    &-line {
+      display: block;
+      width: 100%;
+      height: 3px;
+      background-color: $default;
+      position: absolute;
+      left: 0;
+      transition: all $transition-base;
+
+      &:nth-child(1) {
+        top: 0.25rem;
+      }
+
+      &:nth-child(2) {
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      &:nth-child(3) {
+        bottom: 0.25rem;
+      }
+    }
+
+    &--active &-line {
+      &:nth-child(1) {
+        transform: rotate(45deg);
+        top: 50%;
+      }
+
+      &:nth-child(2) {
+        opacity: 0;
+      }
+
+      &:nth-child(3) {
+        transform: rotate(-45deg);
+        bottom: 50%;
+      }
+    }
+  }
+
+  &__mobile-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: $white;
+    padding: 10rem $container-padding $space-xl;
+    display: none;
+    flex-direction: column;
+    z-index: 5;
+
+    @media (max-width: $breakpoint-lg) {
+      &.header__mobile-menu--active {
+        display: flex;
+        justify-content: space-between;
+      }
+    }
+  }
+
+  &__mobile-list {
+    list-style: none;
+    margin: 0 0 $space-xl 0;
+    padding: 0;
+  }
+
+  &__mobile-item {
+    margin-bottom: $space-lg;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  &__mobile-link {
+    @include m.montserrat(500);
+    font-size: $fs-lg;
+    color: $default;
+    text-decoration: none;
+    display: block;
+    padding: $space-sm 0;
+  }
+
+  &__mobile-button {
+    @include m.montserrat(500);
+    font-size: $fs-lg;
+    color: $default;
+    text-decoration: none;
+    padding: $space-md $space-lg;
+    border: 1px solid rgba($default, 0.2);
+    border-radius: $radius-sm;
+    background: transparent;
+    cursor: pointer;
+    text-align: center;
+    transition: all $transition-base;
+    max-width: 30rem;
+
+    &:hover {
+      background-color: rgba($default, 0.05);
+    }
+  }
+}

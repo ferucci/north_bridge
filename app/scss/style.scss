@@ -1,0 +1,51 @@
+@use "reset";
+@use "vars" as *;
+@use "mixins" as m;
+@use "header";
+@use "hero";
+@use "services";
+@use "workflow";
+@use "calculation";
+@use "footer";
+
+body {
+  font-size: $fs-base;
+  line-height: 116%;
+  color: $default;
+  margin: 0;
+  padding: 0;
+  background-color: $bg-color;
+}
+
+.container {
+  max-width: $container-max-width;
+  margin: 0 auto;
+  padding: 0 $container-padding;
+}
+
+.title {
+  @include m.dela-gothic-one;
+  color: $primary;
+}
+
+
+*::-webkit-scrollbar {
+  height: 2px;
+  background-color: transparent;
+  border-radius: 1rem;
+}
+
+*::-webkit-scrollbar-track {
+  background-color: $white;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: $primary;
+  height: 1px;
+  border-radius: 1rem;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: $primary $white; // thumb track
+}

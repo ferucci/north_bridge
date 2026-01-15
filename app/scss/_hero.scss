@@ -1,0 +1,278 @@
+@use "vars" as *;
+@use "mixins" as m;
+
+.hero {
+  padding: $space-4xl 0 $space-lg;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: 1fr 456px;
+    gap: $space-3xl;
+    align-items: start;
+
+    @media (max-width: $breakpoint-md) {
+      grid-template-columns: 1fr;
+      gap: $space-2xl;
+    }
+  }
+
+  &__description {
+    .title {
+      font-size: $fs-3xl;
+      line-height: 1.2;
+      margin-bottom: $space-2xl;
+      color: $primary;
+      text-transform: uppercase;
+
+      @media (max-width: $breakpoint-xs) {
+        font-size: $fs-title;
+      }
+    }
+  }
+
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    &--first {
+      margin-bottom: $space-3xl;
+
+      .hero__list-item {
+        @include m.montserrat(500);
+        font-size: $fs-xl;
+        line-height: 1.5;
+        margin-bottom: $space-lg;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+
+        @media (max-width: $breakpoint-xs) {
+          font-size: $fs-lg;
+          margin-bottom: $space-md;
+        }
+      }
+
+      .hero__list-item:nth-child(2) {
+        margin-bottom: calc($space-lg - 8px);
+      }
+    }
+
+    &--second {
+      .hero__list-item {
+        @include m.montserrat(400);
+        font-size: $fs-xl;
+        line-height: 1.5;
+        margin-bottom: $space-lg;
+        display: flex;
+        align-items: flex-start;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+
+        &::before {
+          content: '';
+          display: block;
+          width: 1.5rem; // 24px
+          height: 1.5rem;
+          background-image: url("data:image/svg+xml,%3Csvg width='29' height='29' viewBox='0 0 29 29' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4.83331 15.2384L10.782 21.1459L24.1666 7.85419' stroke='%23AA978F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+          background-size: contain;
+          background-repeat: no-repeat;
+          background-position: center;
+          margin-right: $space-sm;
+          flex-shrink: 0;
+          margin-top: 0.125rem;
+        }
+
+
+        @media (max-width: $breakpoint-xs) {
+          font-size: $fs-lg;
+          margin-bottom: $space-md;
+        }
+      }
+    }
+  }
+
+  &__note {
+    @include m.montserrat(400);
+    font-size: 18px;
+    color: $text-muted;
+    margin-top: $space-2xl;
+  }
+
+  &__form {
+    background: $white;
+    box-shadow: $shadow-form;
+    padding: $space-xl $space-xl $space-3xl;
+
+    @media (max-width: $breakpoint-sm) {
+      padding: $space-xl;
+    }
+  }
+
+  &__form-title {
+    @include m.montserrat(600);
+    font-size: $fs-xl;
+    color: $default;
+    margin-bottom: $space-lg;
+  }
+
+  &__form-group {
+    padding: $space-lg 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-top: 1px solid $line-20;
+
+    &--last {
+      gap: $space-md;
+    }
+  }
+
+  &__form-label {
+    @include m.montserrat(400);
+    font-size: $fs-label;
+    color: $default;
+    display: block;
+  }
+
+  &__form-input {
+    @include m.montserrat(700);
+    font-size: $fs-input;
+    color: $default;
+    width: 100%;
+    padding: 0 $space-md;
+    border: none;
+    transition: border-color $transition-base;
+
+    &:focus {
+      outline: none;
+      border-color: $primary;
+    }
+
+    &::placeholder {
+      color: $default;
+      @include m.montserrat(700);
+      text-align: right
+    }
+  }
+
+  &__form-commission {
+    @include m.montserrat(700);
+    font-size: $fs-input;
+    color: $default;
+    flex-shrink: 0;
+  }
+
+  &__commission-info {
+    @include m.montserrat(400);
+    font-size: $fs-sm;
+    color: $text-muted;
+    display: block;
+    margin-top: $space-xs;
+  }
+
+  &__deadline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: $space-xl;
+    padding-top: $space-lg;
+    border-top: 1px solid $line-20;
+  }
+
+  &__deadline-label {
+    @include m.montserrat(400);
+    font-size: $fs-md;
+    color: $default;
+  }
+
+  &__deadline-value {
+    @include m.montserrat(700);
+    font-size: $fs-input;
+    color: $default;
+    margin-left: $space-sm
+  }
+
+  &__form-button {
+    @include m.montserrat(500);
+    font-size: $fs-lg;
+    color: $white;
+    text-decoration: none;
+    padding: $space-md $space-xl;
+    border-radius: $radius-sm;
+    border: none;
+    background: $primary;
+    cursor: pointer;
+    transition: all $transition-base;
+    width: 100%;
+    text-align: center;
+    box-shadow: $shadow-button;
+
+    &:hover {
+      background: #1A2B4A;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba($primary, 0.3);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+
+  &__benefits {
+    margin-top: $space-lg;
+    padding-top: $space-lg;
+    border-top: 1px solid $line-20;
+  }
+
+  &__benefits-title {
+    @include m.montserrat(500);
+    font-size: $fs-lg;
+    color: $default;
+    margin-bottom: $space-md;
+  }
+
+  &__benefits-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__benefits-item {
+    @include m.montserrat(500);
+    font-size: $fs-lg;
+    color: $default;
+    line-height: 116%;
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: $space-sm;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    &::before {
+      content: '';
+      display: block;
+      width: 29px;
+      height: 29px;
+      background-image: url("data:image/svg+xml,%3Csvg width='29' height='29' viewBox='0 0 29 29' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4.83331 15.2384L10.782 21.1459L24.1666 7.85419' stroke='%23AA978F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: top;
+      margin-right: $space-sm;
+      flex-shrink: 0;
+    }
+  }
+}
+
+.hero__deadline-label {
+  &--normal {
+    @include m.montserrat(400);
+    font-size: $fs-md;
+  }
+}

@@ -1,0 +1,159 @@
+@use "vars" as *;
+@use "mixins" as m;
+
+.workflow {
+  padding: $space-2xl 0 $space-3xl 0;
+
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-xl;
+    margin-bottom: $space-xl;
+  }
+
+  .title {
+    font-size: $fs-title;
+    text-transform: uppercase;
+    line-height: 116%;
+    text-wrap: nowrap;
+
+    @media (max-width: $breakpoint-xs) {
+      text-wrap: wrap;
+    }
+  }
+
+  .line {
+    width: 100%;
+    height: 1px;
+    background-color: $line-20;
+
+    @media (max-width: $breakpoint-xs) {
+      display: none;
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: $space-sm;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    @media (max-width: $breakpoint-lg) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: $breakpoint-sm) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__item {
+    border: 1px solid $border-color;
+    border-radius: $radius-sm;
+    padding: $space-md $space-lg $space-xl;
+    transition: all $transition-base;
+    height: 100%; // Чтобы все элементы были одинаковой высоты
+    display: flex;
+    flex-direction: column;
+    min-width: 0; // Для корректной работы text-overflow
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 4px 20px rgba($default, 0.1);
+    }
+  }
+
+  &__header {
+    display: flex;
+    align-items: baseline;
+    gap: $space-sm;
+    margin-bottom: $space-lg;
+    flex-wrap: nowrap; // Запрещаем перенос
+    min-width: 0; // Для корректной работы text-overflow
+  }
+
+  &__number {
+    @include m.montserrat(400);
+    font-size: 2.5rem; // 40px
+    color: $default;
+    line-height: 1;
+    flex-shrink: 0; // Чтобы цифра не сжималась
+
+    @media (max-width: $breakpoint-sm) {
+      font-size: 2rem;
+    }
+  }
+
+  &__title {
+    @include m.montserrat(600);
+    font-size: 2.25rem; // 36px
+    color: $default;
+    margin: 0;
+    line-height: 1;
+    @include m.ellipsis;
+
+    @media (max-width: $breakpoint-sm) {
+      font-size: 1.75rem;
+    }
+  }
+
+  &__currency {
+    display: block;
+    @include m.montserrat(400);
+    font-size: 1.75rem; // 28px
+    color: $text-muted;
+    line-height: 1;
+    margin-bottom: $space-lg;
+    white-space: nowrap; // Чтобы валюта тоже не переносилась
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    @media (max-width: $breakpoint-sm) {
+      font-size: 1.25rem;
+    }
+  }
+
+  &__description {
+    @include m.montserrat(500);
+    font-size: 1rem; // 16px
+    color: $default;
+    line-height: 1.4;
+    margin: 0;
+    // Если нужно, чтобы описание тоже было фиксированной высоты:
+    // display: -webkit-box;
+    // -webkit-line-clamp: 3;
+    // -webkit-box-orient: vertical;
+    // overflow: hidden;
+  }
+}
+
+
+.procedure {
+
+  .workflow {
+    &__list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: $space-sm;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      @media (max-width: $breakpoint-lg) {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      @media (max-width: $breakpoint-sm) {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+}
+
+.directions {
+  border-top: 1px solid $line-10;
+  border-bottom: 1px solid $line-10;
+}

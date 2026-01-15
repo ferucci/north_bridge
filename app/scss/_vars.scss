@@ -1,0 +1,60 @@
+// Colors
+$default: #02071B;
+$line-10: rgba(#000000, 0.1);
+$line-20: rgba(#000000, 0.2);
+$border-color: #1C243B33;
+$white: #ffffff;
+$primary: #1F3256;
+$check-color: #AA978F;
+$form-shadow: rgba(#1F3256, 0.31);
+$button-shadow: rgba(#1F3256, 0.50);
+$text-muted: rgba($default, 0.4);
+$text-muted-60: rgba($default, .6);
+$input-bg: #f8f9fa;
+$bg-color: #ECE7EE;
+
+// Font sizes
+$fs-base: 1rem;
+$fs-lg: 1.25rem; // 20px
+$fs-xl: 1.5rem; // 32px
+$fs-2xl: 2.5rem; // 40px
+$fs-3xl: 3rem; // 48px
+$fs-title: 1.88rem;
+
+// Additional font sizes
+$fs-sm: 0.75rem; // 12px
+$fs-md: 1.125rem; // 18px
+$fs-input: 1.75rem; // 28px
+$fs-label: 1.375rem; // 22px
+
+// Spacings
+$space-xs: 0.25rem; // 4px
+$space-sm: 0.5rem; // 8px
+$space-md: 1rem; // 16px
+$space-lg: 1.5rem; // 24px
+$space-xl: 2rem; // 32px
+$space-2xl: 2.125rem; // 34px
+$space-3xl: 3rem; // 48px
+$space-4xl: 4rem; // 64px
+
+// Container
+$container-max-width: 1440px;
+$container-padding: 1rem;
+
+// Breakpoints
+$breakpoint-lg: 1200px;
+$breakpoint-md: 992px;
+$breakpoint-sm: 768px;
+$breakpoint-xs: 576px;
+
+// Transitions
+$transition-base: 0.3s ease;
+
+// Border radius
+$radius-sm: 0.375rem; // 6px
+$radius-md: 0.625rem; // 10px
+$radius-lg: 1rem; // 16px
+
+// Shadows
+$shadow-form: 0 0 57.7px 0 $form-shadow;
+$shadow-button: 0 0 11.2px 0 $button-shadow;

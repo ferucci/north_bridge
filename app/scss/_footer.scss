@@ -1,0 +1,80 @@
+@use "vars" as *;
+@use "mixins" as m;
+
+.footer {
+  padding: $space-2xl 0;
+  border-top: 1px solid $line-10;
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    @media (max-width: $breakpoint-sm) {
+      flex-direction: column;
+      gap: $space-lg;
+      align-items: flex-start;
+    }
+  }
+
+  &__contacts {
+    display: flex;
+    gap: $space-xl;
+
+    @media (max-width: $breakpoint-sm) {
+      flex-direction: column;
+      gap: $space-md;
+      width: 100%;
+    }
+  }
+
+  &__contact-link {
+    display: flex;
+    align-items: center;
+    gap: $space-sm;
+    text-decoration: none;
+    transition: all $transition-base;
+
+    &:hover {
+      opacity: 0.8;
+
+      .footer__contact-text {
+        color: $primary;
+      }
+
+      svg path {
+        stroke: $primary;
+      }
+    }
+  }
+
+  &__contact-icon {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    svg {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &__contact-text {
+    @include m.montserrat(400);
+    font-size: $fs-base;
+    color: $default;
+    transition: color $transition-base;
+  }
+
+  // Для мобильных устройств
+  @media (max-width: $breakpoint-sm) {
+    padding: $space-xl 0;
+
+    &__contact-link {
+      padding: $space-sm 0;
+    }
+  }
+}

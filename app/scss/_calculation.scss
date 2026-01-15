@@ -1,0 +1,258 @@
+@use "vars" as *;
+@use "mixins" as m;
+
+.calculation {
+  padding: $space-3xl 0 $space-2xl 0;
+
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-xl;
+    margin-bottom: $space-xl;
+
+    @media (max-width: $breakpoint-sm) {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: $space-md;
+    }
+  }
+
+  .title {
+    font-size: $fs-title;
+    text-transform: uppercase;
+    line-height: 116%;
+    text-wrap: nowrap;
+
+    @media (max-width: $breakpoint-sm) {
+      text-wrap: wrap;
+    }
+  }
+
+  .line {
+    width: 100%;
+    height: 1px;
+    background-color: $line-20;
+
+    @media (max-width: $breakpoint-sm) {
+      display: none;
+    }
+  }
+
+  &__form {
+    width: 100%;
+  }
+
+  &__inputs {
+    border: 1px solid $border-color;
+    border-radius: 5px;
+  }
+
+  &__inputs,
+  &__row {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    flex: 1;
+
+    @media (max-width: $breakpoint-md) {
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: $breakpoint-sm) {
+      gap: $space-sm;
+    }
+  }
+
+  &__row {
+    gap: $space-sm;
+  }
+
+  &__input-group {
+
+    &--country {
+      width: 100%;
+      flex: 1;
+    }
+  }
+
+  &__input {
+    @include m.montserrat(400);
+    font-size: $fs-lg;
+    color: $default;
+    width: 100%;
+    height: 100%;
+    padding: $space-md $space-lg;
+    transition: all $transition-base;
+    border: none;
+    background: transparent;
+    min-width: 256px;
+
+    border-right: 1px solid $border-color;
+
+    &:focus {
+      outline: none;
+    }
+
+    &::placeholder {
+      font-size: $fs-xl;
+      color: $text-muted;
+    }
+
+    @media (max-width: $breakpoint-md) {
+      border-right: none;
+      max-width: 100%;
+    }
+
+  }
+
+  &__country-scroll {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    overflow: hidden;
+    height: 100%;
+    position: relative;
+
+  }
+
+  &__country-fixed {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    padding: $space-md $space-lg;
+
+    @media (max-width: $breakpoint-sm) {
+      padding: $space-md $space-sm;
+    }
+  }
+
+  &__country-label {
+    @include m.montserrat(400);
+    font-size: $fs-lg;
+    line-height: 116%;
+    color: $text-muted-60;
+    white-space: nowrap;
+    max-width: 200px;
+    @include m.ellipsis;
+
+    @media (max-width: $breakpoint-sm) {
+      font-size: 1rem;
+    }
+  }
+
+  .light-text {
+    color: $text-muted-60;
+  }
+
+  &__countries-scroll {
+    flex: 1;
+    overflow: auto;
+    position: relative;
+  }
+
+  &__countries-container {
+    display: flex;
+    padding: $space-md 0;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  &__country-option {
+    @include m.montserrat(400);
+    font-size: $fs-xl;
+    color: $default;
+    padding: 0 $space-sm;
+    cursor: pointer;
+    transition: all $transition-base;
+    white-space: nowrap;
+    flex-shrink: 0;
+    position: relative;
+
+    &:hover {
+      color: $primary;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -$space-md;
+      left: $space-lg;
+      right: $space-lg;
+      height: 2px;
+      background: $primary;
+      transform: scaleX(0);
+      transition: transform $transition-base;
+    }
+
+    &--active,
+    &:hover {
+      color: $primary;
+
+      &::after {
+        transform: scaleX(1);
+      }
+    }
+
+    @media (max-width: $breakpoint-sm) {
+      font-size: 1rem;
+      padding: 0 $space-md;
+
+      &::after {
+        left: $space-md;
+        right: $space-md;
+      }
+    }
+  }
+
+  &__scroll-next {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    background: transparent;
+    border: none;
+    border: none;
+    cursor: pointer;
+    transition: all $transition-base;
+
+    &:hover {
+      transform: scale(1.15);
+    }
+
+    svg {
+      width: 8px;
+      height: 12px;
+    }
+
+    @media (max-width: $breakpoint-sm) {
+      width: 36px;
+    }
+  }
+
+  &__button {
+    @include m.montserrat(500);
+    font-size: $fs-xl;
+    color: $white;
+    padding: $space-md $space-3xl;
+    border: none;
+    border-radius: $radius-sm;
+    background: $primary;
+    cursor: pointer;
+    transition: all $transition-base;
+    white-space: nowrap;
+    flex-shrink: 0;
+
+    &:hover {
+      background: #1A2B4A;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba($primary, 0.3);
+    }
+
+    @media (max-width: $breakpoint-md) {
+      order: 3;
+      width: 100%;
+      margin-top: $space-md;
+    }
+  }
+}

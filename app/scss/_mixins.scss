@@ -1,0 +1,32 @@
+@use "vars" as *;
+
+@mixin montserrat($weight: 500, $style: normal) {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: $weight;
+  font-style: $style;
+  font-display: swap;
+  font-variation-settings:
+    'wdth' 100, // Можно настроить вариативные параметры
+    'GRAD' 0;
+}
+
+@mixin dela-gothic-one {
+  font-family: "Dela Gothic One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@mixin borderSettings($color: $default, $opacity: .2) {
+  $border-color: rgba($color, $opacity);
+  border-radius: 6px;
+}
+
+@mixin ellipsis {
+  white-space: nowrap; // Запрещаем перенос текста
+  overflow: hidden; // Скрываем переполнение
+  text-overflow: ellipsis; // Добавляем многоточие
+  flex: 1; // Занимаем всё доступное пространство
+  min-width: 0; // Для корректной работы text-overflow
+}

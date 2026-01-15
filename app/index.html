@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NORTH BRIDGE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__top">
+            <div class="header__container">
+                <div class="header__inner">
+                    <div class="header__logo">
+                        <img src="./images/logo.svg" alt="logo">
+                    </div>
+
+                    <nav class="header__nav">
+                        <ul class="header__menu">
+                            <li class="header__menu-item">
+                                <a href="#services" class="header__menu-link">Как мы работаем</a>
+                            </li>
+                            <li class="header__menu-item">
+                                <a href="#directions" class="header__menu-link">Направления</a>
+                            </li>
+                            <li class="header__menu-item">
+                                <a href="#calculation" class="header__menu-link">Тарифы</a>
+                            </li>
+                            <li class="header__menu-item">
+                                <a href="#" class="header__menu-link">Документация</a>
+                            </li>
+                            <li class="header__menu-item">
+                                <a href="#" class="header__menu-link">FAQ</a>
+                            </li>
+                        </ul>
+
+                    </nav>
+                    <button class="header__button">Получить расчёт</button>
+                    <button class="header__burger" id="burgerBtn">
+                        <span class="header__burger-line"></span>
+                        <span class="header__burger-line"></span>
+                        <span class="header__burger-line"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="header__mobile-menu" id="mobileMenu">
+                <ul class="header__mobile-list">
+                    <li class="header__mobile-item">
+                        <a href="#services" class="header__mobile-link">Как мы работаем</a>
+                    </li>
+                    <li class="header__mobile-item">
+                        <a href="#directions" class="header__mobile-link">Направления</a>
+                    </li>
+                    <li class="header__mobile-item">
+                        <a href="#calculation" class="header__mobile-link">Тарифы</a>
+                    </li>
+                    <li class="header__mobile-item">
+                        <a href="#" class="header__mobile-link">Документация</a>
+                    </li>
+                    <li class="header__mobile-item">
+                        <a href="#" class="header__mobile-link">FAQ</a>
+                    </li>
+                </ul>
+
+                <button class="header__mobile-button">Получить расчёт</button>
+            </div>
+        </div>
+
+        <section class="hero" id="hero">
+            <div class="hero__inner container">
+                <div class="hero__description">
+                    <h1 class="title">B2B‑ПЕРЕВОДЫ<br>В КИТАЙ, ЕВРОПУ И США</h1>
+
+                    <ul class="hero__list hero__list--first">
+                        <li class="hero__list-item">Официально по агентскому договору.</li>
+                        <li class="hero__list-item">Помогаем оплачивать инвойсы и контракты,
+                        </li>
+                        <li class="hero__list-item">с документами для бухгалтерии</li>
+                        <li class="hero__list-item">и сопровождением валютного контроля</li>
+                    </ul>
+
+                    <ul class="hero__list hero__list--second">
+                        <li class="hero__list-item">Сроки обычно 1–3 рабочих дня*</li>
+                        <li class="hero__list-item">Комиссия от 0,8%</li>
+                        <li class="hero__list-item">Комплаенс / KYC и поддержка документов.</li>
+                    </ul>
+
+                    <p class="hero__note">* Зависит от валюты, реквизитов и банка получателя.</p>
+                </div>
+
+                <div class="hero__form">
+                    <h3 class="hero__form-title">Рассчитайте платёж</h3>
+
+                    <form class="hero__form-fields">
+                        <div class="hero__form-group">
+                            <label class="hero__form-label" for="sum">Сумма:</label>
+                            <input type="text" class="hero__form-input" placeholder="$50,000" id="sum">
+                        </div>
+
+                        <div class="hero__form-group">
+                            <label class="hero__form-label" for="currency">Валюта:</label>
+                            <input type="text" id="currency" class="hero__form-input" placeholder="USD">
+                        </div>
+
+                        <div class="hero__form-group hero__form-group--last">
+                            <label class="hero__form-label">Комиссия:</label>
+                            <span class="hero__form-commission">от 0,8%</span>
+                            <span class="hero__commission-info">Точная комиссия после заявки</span>
+                        </div>
+
+                        <div class="hero__deadline">
+                            <span class="hero__deadline-label">Срок: </span>
+                            <span class="hero__deadline-label--normal">обычно
+                                <span class="hero__deadline-value">1–3 дня*<span>
+                                    </span>
+                        </div>
+
+                        <button type="button" class="hero__form-button">Рассчитать</button>
+                    </form>
+
+                    <div class="hero__benefits">
+                        <ul class="hero__benefits-list">
+                            <li class="hero__benefits-item">Договор и отчёт агента</li>
+                            <li class="hero__benefits-item">Подтверждение исполнения платежа.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main class="main">
+        <section class="services" id="services">
+            <div class="container">
+                <div class="services__inner">
+                    <div class="services__item">
+                        <div class="services__icon">
+                            <svg width="37" height="47" viewBox="0 0 37 47" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6.74663 46.6607H29.8593C34.3644 46.6607 36.606 44.3755 36.606 39.8487V20.0876C36.606 17.2802 36.3013 16.0613 34.5602 14.2768L22.5468 2.06746C20.8929 0.369943 19.5435 0 17.0842 0H6.74663C2.26339 0 0 2.30694 0 6.83373V39.8487C0 44.3973 2.26339 46.6607 6.74663 46.6607ZM6.92074 43.1567C4.67907 43.1567 3.50387 41.9598 3.50387 39.7834V6.89901C3.50387 4.74444 4.67907 3.50387 6.94246 3.50387H16.6054V16.1484C16.6054 18.8906 17.9982 20.2399 20.6969 20.2399H33.1021V39.7834C33.1021 41.9598 31.9486 43.1567 29.6852 43.1567H6.92074ZM21.0887 16.9537C20.2399 16.9537 19.8917 16.6055 19.8917 15.7349V4.17857L32.4274 16.9537H21.0887ZM26.3119 26.2249H9.79346C9.01002 26.2249 8.44415 26.8125 8.44415 27.5525C8.44415 28.3142 9.01002 28.9018 9.79346 28.9018H26.3119C27.0736 28.9018 27.6612 28.3142 27.6612 27.5525C27.6612 26.8125 27.0736 26.2249 26.3119 26.2249ZM26.3119 33.8203H9.79346C9.01002 33.8203 8.44415 34.4297 8.44415 35.1914C8.44415 35.9313 9.01002 36.4972 9.79346 36.4972H26.3119C27.0736 36.4972 27.6612 35.9313 27.6612 35.1914C27.6612 34.4297 27.0736 33.8203 26.3119 33.8203Z"
+                                    fill="#AA978F" />
+                            </svg>
+                        </div>
+                        <h3 class="services__title">Договор и отчёт агента</h3>
+                    </div>
+
+                    <div class="services__divider services__divider--1"></div>
+
+                    <div class="services__item">
+                        <div class="services__icon">
+                            <svg width="38" height="38" viewBox="0 0 38 38" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M25.9916 26.0208L35.75 35.75M30.125 16.0625C30.125 23.8289 23.8289 30.125 16.0625 30.125C8.29599 30.125 2 23.8289 2 16.0625C2 8.29599 8.29599 2 16.0625 2C23.8289 2 30.125 8.29599 30.125 16.0625Z"
+                                    stroke="#AA978F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="services__title">KYC‑проверка</h3>
+                    </div>
+
+                    <div class="services__divider services__divider--2"></div>
+
+                    <div class="services__item">
+                        <div class="services__icon">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M33.7877 12.2444C34.8079 12.2444 35.3472 11.6861 35.3472 10.6658V5.94895C35.3472 1.98301 33.3448 0 29.3019 0H24.6043C23.584 0 23.0256 0.558325 23.0256 1.54018C23.0256 2.54125 23.584 3.09966 24.6043 3.09966H29.2634C31.1501 3.09966 32.2475 4.12004 32.2475 6.12219V10.6658C32.2475 11.6861 32.8058 12.2444 33.7877 12.2444ZM1.5594 12.2444C2.56056 12.2444 3.09958 11.6861 3.09958 10.6658V6.12219C3.09958 4.12004 4.1777 3.09966 6.10297 3.09966H10.7619C11.7631 3.09966 12.3214 2.54125 12.3214 1.54018C12.3214 0.558325 11.7631 0 10.7619 0H6.04514C2.04076 0 0 1.98301 0 5.94895V10.6658C0 11.6861 0.558325 12.2444 1.5594 12.2444ZM9.70312 28.4933H25.2589C26.6643 28.4933 27.2997 27.9543 27.2997 26.5488V8.7598C27.2997 7.35433 26.6643 6.81531 25.2589 6.81531H9.70312C8.29766 6.81531 7.66237 7.35433 7.66237 8.7598V26.5488C7.66237 27.9543 8.29766 28.4933 9.70312 28.4933ZM10.7619 25.9905C10.3769 25.9905 10.1844 25.8173 10.1844 25.3744V9.95341C10.1844 9.51058 10.3769 9.31804 10.7619 9.31804H24.2C24.5851 9.31804 24.7777 9.51058 24.7777 9.95341V25.3744C24.7777 25.8173 24.5851 25.9905 24.2 25.9905H10.7619ZM13.4573 14.3044H21.5048C22.14 14.3044 22.5636 13.8808 22.5636 13.2841C22.5636 12.6487 22.14 12.2252 21.5048 12.2252H13.4573C12.8219 12.2252 12.4177 12.6487 12.4177 13.2841C12.4177 13.8808 12.8219 14.3044 13.4573 14.3044ZM13.4573 18.4436H17.7698C18.3859 18.4436 18.8094 18.0009 18.8094 17.404C18.8094 16.7879 18.3859 16.3451 17.7698 16.3451H13.4573C12.8219 16.3451 12.4177 16.7879 12.4177 17.404C12.4177 18.0009 12.8219 18.4436 13.4573 18.4436ZM6.04514 35.3278H10.7619C11.7631 35.3278 12.3214 34.7695 12.3214 33.7877C12.3214 32.7866 11.7631 32.2283 10.7619 32.2283H6.10297C4.1777 32.2283 3.09958 31.2079 3.09958 29.2056V24.6622C3.09958 23.6418 2.54125 23.0835 1.5594 23.0835C0.539021 23.0835 0 23.6418 0 24.6622V29.3597C0 33.3448 2.04076 35.3278 6.04514 35.3278ZM24.6043 35.3278H29.3019C33.3448 35.3278 35.3472 33.3256 35.3472 29.3597V24.6622C35.3472 23.6418 34.7889 23.0835 33.7877 23.0835C32.7866 23.0835 32.2475 23.6418 32.2475 24.6622V29.2056C32.2475 31.2079 31.1501 32.2283 29.2634 32.2283H24.6043C23.584 32.2283 23.0256 32.7866 23.0256 33.7877C23.0256 34.7695 23.584 35.3278 24.6043 35.3278Z"
+                                    fill="#AA978F" />
+                            </svg>
+                        </div>
+                        <h3 class="services__title">Поддержка ВЭД, документов</h3>
+                    </div>
+
+                    <div class="services__divider services__divider--3"></div>
+
+                    <div class="services__item">
+                        <div class="services__icon">
+                            <svg width="38" height="35" viewBox="0 0 38 35" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M18.9806 18.0968C23.5637 18.0968 27.279 14.3815 27.279 9.7984C27.279 5.21531 23.5637 1.5 18.9806 1.5C14.3976 1.5 10.6823 5.21531 10.6823 9.7984C10.6823 14.3815 14.3976 18.0968 18.9806 18.0968Z"
+                                    stroke="#AA978F" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M13.4237 15.9257C13.4054 15.9257 13.4054 15.9257 13.387 15.9441"
+                                    stroke="#AA978F" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M28.1254 17.6C32.891 20.5072 36.1294 25.6408 36.4606 31.5472C36.479 32.0808 36.0558 32.5224 35.5222 32.5224H2.43898C1.90538 32.5224 1.48218 32.0808 1.50058 31.5472C1.83178 25.6776 5.05178 20.5624 9.76218 17.6552"
+                                    stroke="#AA978F" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="services__title">Персональный менеджер</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="workflow procedure">
+            <div class="container">
+                <div class="workflow__inner">
+                    <div class="workflow__top">
+                        <h2 class="title">Как это работает</h2>
+                        <div class="line"></div>
+                    </div>
+                    <ul class="workflow__list">
+                        <li class="workflow__item">
+                            <div class="workflow__header">
+                                <div class="workflow__number">01</div>
+                                <h3 class="workflow__title">Китай</h3>
+                            </div>
+                            <span class="workflow__currency">CNY / USD</span>
+                            <p class="workflow__description">Оплата инвойсов за товары и оборудование.</p>
+                        </li>
+                        <li class="workflow__item">
+                            <div class="workflow__header">
+                                <div class="workflow__number">02</div>
+                                <h3 class="workflow__title">США</h3>
+                            </div>
+                            <span class="workflow__currency">USD</span>
+                            <p class="workflow__description">Прямые переводы в долларах по контрактам.</p>
+                        </li>
+                        <li class="workflow__item">
+                            <div class="workflow__header">
+                                <div class="workflow__number">03</div>
+                                <h3 class="workflow__title">Европа</h3>
+                            </div>
+                            <span class="workflow__currency">EUR / GBP</span>
+                            <p class="workflow__description">Платежи в евро и фунтах для европейских поставщиков.</p>
+                        </li>
+                        <li class="workflow__item">
+                            <div class="workflow__header">
+                                <div class="workflow__number">04</div>
+                                <h3 class="workflow__title">Европа Переполнение</h3>
+                            </div>
+                            <span class="workflow__currency">EUR / USD</span>
+                            <p class="workflow__description">Платежи в других валютах по запросу.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="workflow directions" id="directions">
+            <div class="container">
+                <div class="workflow__inner">
+                    <div class="workflow__top">
+                        <h2 class="title">Направления перевода</h2>
+                        <div class="line"></div>
+                    </div>
+                    <ul class="workflow__list">
+                        <li class="workflow__item">
+                            <div class="workflow__header">
+                                <img src="./images/flags/china.jpg" alt="flag country" class="workflow__image">
+                                <h3 class="workflow__title">Китай</h3>
+                            </div>
+                            <span class="workflow__currency">CNY / USD</span>
+                            <p class="workflow__description">Оплата инвойсов за товары и оборудование.</p>
+                        </li>
+                        <li class="workflow__item">
+                            <div class="workflow__header">
+                                <img src="./images/flags/EUR.jpg" alt="flag country" class="workflow__image">
+                                <h3 class="workflow__title">США</h3>
+                            </div>
+                            <span class="workflow__currency">USD</span>
+                            <p class="workflow__description">Платежи за товары и услуги.</p>
+                        </li>
+                        <li class="workflow__item">
+                            <div class="workflow__header">
+                                <img src="./images/flags/US.jpg" alt="flag country" class="workflow__image">
+                                <h3 class="workflow__title">Европа</h3>
+                            </div>
+                            <span class="workflow__currency">EUR / GBP</span>
+                            <p class="workflow__description">Оплата товаров, услуг и лицензий.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="calculation" id="calculation">
+            <div class="container">
+                <div class="calculation__inner">
+                    <div class="calculation__top">
+                        <h2 class="title">Получите расчёт под вашу сделку</h2>
+                        <div class="line"></div>
+                    </div>
+                    <form class="calculation__form">
+                        <div class="calculation__row">
+                            <div class="calculation__inputs">
+                                <div class="calculation__input-group calculation__input-group--company">
+                                    <input type="text" class="calculation__input" placeholder="Компания / ИНН">
+                                </div>
+
+                                <div class="calculation__input-group calculation__input-group--country">
+                                    <div class="calculation__country-scroll">
+                                        <div class="calculation__country-fixed">
+                                            <span class="calculation__country-label">Страна</span>
+                                        </div>
+                                        <div class="calculation__countries-scroll">
+                                            <div class="calculation__countries-container">
+                                                <div class="calculation__country-option" data-value="china">Китай</div>
+                                                <div class="calculation__country-option" data-value="europe">Европа
+                                                </div>
+                                                <div class="calculation__country-option" data-value="usa">США</div>
+                                                <div class="calculation__country-option  light-text" data-value="other">
+                                                    другое</div>
+                                            </div>
+                                        </div>
+                                        <button type="button" class="calculation__scroll-next"
+                                            aria-label="Показать больше стран">
+                                            <svg width="8" height="12" viewBox="0 0 8 12" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M1.5 1L6.5 6L1.5 11" stroke="#02071B" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                        </button>
+                                    </div>
+                                    <input type="hidden" name="country" class="calculation__country-input" value="">
+                                </div>
+                            </div>
+                            <button type="submit" class="calculation__button">Оставить заявку</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer__inner">
+                    <div class="footer__contacts">
+                        <a href="#" class="footer__contact-link" target="_blank">
+                            <div class="footer__contact-icon">
+                                <svg width="19" height="17" viewBox="0 0 19 17" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M17.7206 0.394732C17.4833 0.197343 17.197 0.0679776 16.892 0.0204022C16.5871 -0.0271732 16.2749 0.00882174 15.9888 0.124556L1.05472 6.15402C0.735341 6.28542 0.46348 6.51084 0.275216 6.80036C0.0869527 7.08989 -0.00881045 7.42982 0.000637471 7.77504C0.0100854 8.12026 0.124298 8.45444 0.328115 8.73324C0.531932 9.01203 0.815716 9.22225 1.1418 9.33598L4.16263 10.3866L5.84638 15.9546C5.86926 16.029 5.90247 16.0998 5.94503 16.165C5.95149 16.175 5.9606 16.1824 5.96747 16.1921C6.01664 16.2607 6.07606 16.3214 6.14366 16.3719C6.16288 16.3866 6.18129 16.4003 6.20184 16.4133C6.28095 16.4658 6.36856 16.5042 6.46078 16.5267L6.47065 16.5276L6.47624 16.53C6.53169 16.5412 6.58812 16.547 6.6447 16.5471C6.65014 16.5471 6.65497 16.5445 6.66037 16.5444C6.74575 16.5429 6.83039 16.5282 6.91127 16.5008C6.93009 16.4944 6.94622 16.4836 6.96447 16.4759C7.02479 16.4509 7.08193 16.4189 7.13472 16.3804C7.17698 16.3448 7.21927 16.3092 7.26156 16.2736L9.51337 13.7875L12.8719 16.3892C13.1676 16.6194 13.5315 16.7445 13.9063 16.7448C14.2989 16.7443 14.6795 16.6088 14.9841 16.3611C15.2887 16.1134 15.4989 15.7684 15.5795 15.3841L18.2984 2.03699C18.36 1.73659 18.3388 1.42509 18.237 1.13581C18.1352 0.84654 17.9567 0.590377 17.7206 0.394732ZM6.97513 10.6519C6.85958 10.767 6.7806 10.9136 6.74808 11.0734L6.49016 12.3268L5.83677 10.1659L9.22448 8.40177L6.97513 10.6519ZM13.8933 15.0716L9.92435 11.9971C9.7583 11.8688 9.55 11.8077 9.34097 11.8261C9.13193 11.8445 8.9375 11.941 8.79642 12.0964L8.07524 12.8924L8.33011 11.6537L14.2326 5.75116C14.3735 5.61046 14.4593 5.42395 14.4746 5.22543C14.4898 5.0269 14.4335 4.82948 14.3157 4.66892C14.1979 4.50836 14.0266 4.39529 13.8326 4.35019C13.6387 4.30508 13.435 4.33092 13.2585 4.42303L4.78742 8.83356L1.68379 7.6978L16.6659 1.70412L13.8933 15.0716Z"
+                                        fill="black" />
+                                </svg>
+
+                            </div>
+                            <span class="footer__contact-text">@northbridgeb2b — telegram</span>
+                        </a>
+
+                        <a href="mailto:#" class="footer__contact-link">
+                            <div class="footer__contact-icon">
+                                <svg width="21" height="17" viewBox="0 0 21 17" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M19.7502 4.125L16.041 6.18565C13.9731 7.33448 12.9391 7.90896 11.8441 8.13417C10.875 8.33344 9.87539 8.33344 8.90622 8.13417C7.81127 7.90896 6.7773 7.33448 4.70935 6.18565L1.00018 4.125M4.33352 15.5833H16.4168C17.5836 15.5833 18.1671 15.5833 18.6127 15.3562C19.0047 15.1566 19.3234 14.8378 19.5231 14.4458C19.7502 14.0002 19.7502 13.4168 19.7502 12.25V4.33333C19.7502 3.16656 19.7502 2.58317 19.5231 2.13752C19.3234 1.74551 19.0047 1.4268 18.6127 1.22707C18.1671 1 17.5836 1 16.4168 1H4.33352C3.16675 1 2.58335 1 2.1377 1.22707C1.74569 1.4268 1.42699 1.74551 1.22726 2.13752C1.00018 2.58317 1.00018 3.16655 1.00018 4.33333V12.25C1.00018 13.4168 1.00018 14.0002 1.22726 14.4458C1.42699 14.8378 1.74569 15.1566 2.1377 15.3562C2.58335 15.5833 3.16673 15.5833 4.33352 15.5833Z"
+                                        stroke="black" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+
+                            </div>
+                            <span class="footer__contact-text">helio@northbridgeb2bru — @mail</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="js/main.min.js"></script>
+</body>
+
+</html>
