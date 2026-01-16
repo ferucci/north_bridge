@@ -23,6 +23,7 @@
     text-transform: uppercase;
     line-height: 116%;
     text-wrap: nowrap;
+    text-align: start;
 
     @media (max-width: $breakpoint-sm) {
       text-wrap: wrap;
